@@ -55,7 +55,7 @@ AI-powered resume builder with ATS analysis, AI content improvement and multiple
 
 **Tech:** React • Vite • Node.js • Express • PostgreSQL • Groq AI
 
-- [Live Demo](https://resume-builder-nu-eight-48.vercel.app/)
+- [Live Demo](https://resumebuilder-atschecker.vercel.app/)
 - [GitHub Repository](https://github.com/mamtakurdia808-code/resume-builder)
 
 ### 🌐 My Portfolio
