@@ -1,6 +1,6 @@
 # Hi, I'm Mamta Kurdia 👋
 
-<h3 align="center">Full Stack Developer | BCA Student</h3>
+<h3 align="center">BCA Student</h3>
 
 <p align="center">
   Building modern web applications with React, Node.js and PostgreSQL.
