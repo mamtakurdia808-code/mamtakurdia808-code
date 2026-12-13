@@ -64,7 +64,7 @@ Personal portfolio showcasing my skills, experience and development projects.
 
 **Tech:** React • Vite • JavaScript • CSS • Framer Motion
 
-- [Live Demo](https://my-portfolio-six-rust-80.vercel.app/)
+- [Live Demo](https://mamtakurdia.vercel.app/)
 - [GitHub Repository](https://github.com/mamtakurdia808-code/MyPortfolio)
 
 ---
